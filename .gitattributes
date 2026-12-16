@@ -1,0 +1,3 @@
+*.cfe binary
+*.xml text eol=crlf
+*.bsl text eol=crlf
